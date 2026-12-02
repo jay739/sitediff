@@ -120,6 +120,10 @@ Worked report examples, viewable without running anything:
 [field diff](docs/report-fields.example.html) ·
 [run summary](docs/report-run.example.html)
 
+## Roadmap
+
+Known defects and planned work, ordered by impact, are in [BACKLOG.md](BACKLOG.md).
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). The short version: no site-specific
